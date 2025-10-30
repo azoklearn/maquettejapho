@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Déesse & Glamour | Ja'Photographie</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="camera-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 3H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div class="loading-text">Chargement</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="container">
+            <div class="header-bar-content">
+                <div class="social-icons" data-aos="fade-right">
+                    <a href="https://www.facebook.com/profile.php?id=100063477757306" target="_blank" rel="noopener noreferrer" title="Facebook" class="social-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="20px" width="20px">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/janellemenutphotographe/" target="_blank" rel="noopener noreferrer" title="Instagram" class="social-link">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" height="20px" width="20px">
+                            <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913a5.885 5.885 0 001.384 2.126A5.868 5.868 0 004.14 23.37c.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558a5.898 5.898 0 002.126-1.384 5.86 5.86 0 001.384-2.126c.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913a5.89 5.89 0 00-1.384-2.126A5.847 5.847 0 0019.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227a3.81 3.81 0 01-.899 1.382 3.744 3.744 0 01-1.38.896c-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421a3.716 3.716 0 01-1.379-.899 3.644 3.644 0 01-.9-1.38c-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 100-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 01-2.88 0 1.44 1.44 0 012.88 0z" fill="currentColor"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="contact-info" data-aos="fade-left">
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>06 26 63 73 20</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Janellemenutphotographe@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="accueil.html">
+                        <span class="logo-text">Ja'Photographie</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="portrait.html">Portrait</a></li>
+                    <li><a href="mariage.html">Mariage</a></li>
+                    <li><a href="grossesse-naissance.html">Grossesse · Naissance</a></li>
+                    <li><a href="deesse-glamour.html" class="active">Déesse · Glamour</a></li>
+                    <li><a href="contact.html" class="btn-cta">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-up">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 3H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Photographe Professionnelle</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    <span class="title-line">Déesse · Glamour</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Révélez la déesse qui sommeille en vous
+                </p>
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#offres" class="btn btn-primary scroll-link">Découvrir mes offres</a>
+                    <a href="#galerie" class="btn btn-outline scroll-link">Voir la galerie</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="500">
+            <div class="scroll-line"></div>
+            <span>Défiler</span>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <main id="offres">
+        <!-- Offer 1 -->
+        <section class="offer">
+            <div class="container">
+                <div class="offer-grid">
+                    <div class="offer-image" data-aos="flip-right" data-aos-delay="100" data-aos-duration="1000">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&h=1200&fit=crop" alt="Shooting Glamour">
+                    </div>
+                    <div class="offer-content" data-aos="slide-up" data-aos-delay="200" data-aos-duration="800">
+                        <blockquote>Glamour Élégance</blockquote>
+                        <p>Un shooting glamour et sophistiqué pour célébrer votre beauté et votre féminité avec classe.</p>
+                        <div class="divider"></div>
+                        <p class="price">140€</p>
+                        <ul>
+                            <li>Shooting en studio ou extérieur</li>
+                            <li>2 à 3 tenues glamour</li>
+                            <li>120 photos + 20 en HD (éditées)</li>
+                            <li>Maquillage et coiffure conseillés</li>
+                        </ul>
+                        <div class="btn-group">
+                            <a href="contact.html" class="btn btn-primary magnetic-btn">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer 2 -->
+        <section class="offer">
+            <div class="container">
+                <div class="offer-grid reverse">
+                    <div class="offer-image" data-aos="flip-left" data-aos-delay="100" data-aos-duration="1000">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&h=1200&fit=crop" alt="Shooting Déesse">
+                    </div>
+                    <div class="offer-content" data-aos="slide-up" data-aos-delay="200" data-aos-duration="800">
+                        <blockquote>Déesse Intemporelle</blockquote>
+                        <p>Incarnez une déesse dans un décor majestueux et des tenues sublimes qui célèbrent votre puissance féminine.</p>
+                        <div class="divider"></div>
+                        <p class="price">180€</p>
+                        <ul>
+                            <li>Shooting thématique "Déesse"</li>
+                            <li>3 tenues avec accessoires</li>
+                            <li>150 photos + 25 en HD (éditées)</li>
+                            <li>Retouches artistiques avancées</li>
+                        </ul>
+                        <div class="btn-group">
+                            <a href="contact.html" class="btn btn-primary magnetic-btn">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offer 3 -->
+        <section class="offer">
+            <div class="container">
+                <div class="offer-grid">
+                    <div class="offer-image" data-aos="rotate-in" data-aos-delay="100" data-aos-duration="1000">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&h=800&fit=crop" alt="Shooting Boudoir">
+                    </div>
+                    <div class="offer-content" data-aos="slide-up" data-aos-delay="200" data-aos-duration="800">
+                        <blockquote>Boudoir Sensuel</blockquote>
+                        <p>Une séance intimiste et sensuelle dans un cadre élégant, pour célébrer votre sensualité en toute confiance.</p>
+                        <div class="divider"></div>
+                        <p class="price">200€</p>
+                        <ul>
+                            <li>Shooting boudoir en studio privé</li>
+                            <li>2 à 3 tenues intimes</li>
+                            <li>100 photos + 20 en HD (éditées)</li>
+                            <li>Confidentialité absolue garantie</li>
+                        </ul>
+                        <div class="btn-group">
+                            <a href="contact.html" class="btn btn-primary magnetic-btn">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="gallery" id="galerie">
+            <div class="container">
+                <div class="gallery-header" data-aos="bounce-in" data-aos-delay="100">
+                    <h2>Portfolio Déesse & Glamour</h2>
+                    <p data-aos="fade-up" data-aos-delay="300">Découvrez mes plus beaux clichés glamour et sensuels</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&h=900&fit=crop" alt="Glamour - Élégance">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&h=900&fit=crop" alt="Déesse - Majesté">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&h=900&fit=crop" alt="Boudoir - Sensualité">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600&h=900&fit=crop" alt="Portrait - Sophistication">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?w=600&h=900&fit=crop" alt="Mode - Chic">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=900&fit=crop" alt="Beauté - Perfection">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&h=900&fit=crop" alt="Glamour - Charme">
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250" data-aos-duration="600">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=900&fit=crop" alt="Déesse - Lumière">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info" data-aos="fade-up">
+                    <h3 style="font-family: var(--font-elegant); font-size: 28px; color: #c9a870; margin-bottom: 15px;">Ja'Photographie</h3>
+                    <p>Photographe professionnelle<br>dans le Grand-Est</p>
+                    <p style="margin-top: 20px;">
+                        <a href="mailto:Janellemenutphotographe@gmail.com" style="color: #a89080; text-decoration: none;">Janellemenutphotographe@gmail.com</a><br>
+                        <a href="tel:0626637320" style="color: #a89080; text-decoration: none;">06 26 63 73 20</a>
+                    </p>
+                </div>
+                <div class="footer-info" data-aos="fade-up" data-aos-delay="100">
+                    <p style="margin-bottom: 10px;"><strong style="color: #fff;">Suivez-moi</strong></p>
+                    <p>
+                        <a href="https://www.facebook.com/profile.php?id=100063477757306" target="_blank" rel="noopener" style="color: #a89080; text-decoration: none;">Facebook</a><br>
+                        <a href="https://www.instagram.com/janellemenutphotographe/" target="_blank" rel="noopener" style="color: #a89080; text-decoration: none;">@janellemenutphotographe</a>
+                    </p>
+                    <p style="margin-top: 20px; font-size: 13px;">SIRET : 92195374100019</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ja'Photographie. Tous droits réservés.</p>
+                <div class="designer-credit">
+                    <p>Site créé par <a href="https://noanwebdesign.netlify.app" target="_blank" rel="noopener">noanweb</a> | Instagram : <a href="https://www.instagram.com/noan.web/" target="_blank" rel="noopener">@noan.web</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

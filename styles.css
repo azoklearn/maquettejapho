@@ -1070,17 +1070,18 @@ button[type="submit"]:hover {
     text-decoration: underline;
 }
 
-/* ====== LIGHTBOX ====== */
+/* ====== LIGHTBOX PREMIUM ====== */
 .lightbox {
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.95);
+    background: rgba(0, 0, 0, 0.97);
     z-index: 10000;
     align-items: center;
     justify-content: center;
-    backdrop-filter: blur(10px);
-    animation: fadeIn 0.3s ease;
+    backdrop-filter: blur(20px);
+    animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 20px;
 }
 
 .lightbox.active {
@@ -1094,13 +1095,16 @@ button[type="submit"]:hover {
 
 .lightbox-content {
     position: relative;
-    max-width: 90%;
-    max-height: 90%;
-    animation: zoomIn 0.3s ease;
+    max-width: 95%;
+    max-height: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: zoomIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @keyframes zoomIn {
-    from { transform: scale(0.8); opacity: 0; }
+    from { transform: scale(0.9); opacity: 0; }
     to { transform: scale(1); opacity: 1; }
 }
 
@@ -1108,65 +1112,122 @@ button[type="submit"]:hover {
     max-width: 100%;
     max-height: 90vh;
     object-fit: contain;
-    border-radius: 8px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.9);
+    transition: transform 0.3s ease;
 }
 
+/* Bouton Fermer - Sobre et Classe */
 .lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 20px;
+    position: fixed;
+    top: 30px;
+    right: 30px;
     width: 50px;
     height: 50px;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border: 2px solid var(--white);
-    border-radius: 50%;
+    background: transparent;
+    border: none;
     color: var(--white);
-    font-size: 24px;
+    font-size: 40px;
+    font-weight: 300;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: var(--transition-fast);
+    transition: all 0.3s ease;
+    z-index: 10001;
+    opacity: 0.7;
+    line-height: 1;
 }
 
 .lightbox-close:hover {
-    background: var(--white);
-    color: var(--primary);
-    transform: rotate(90deg);
+    opacity: 1;
+    transform: scale(1.1);
 }
 
+.lightbox-close::before {
+    content: '×';
+}
+
+/* Flèches de Navigation - Design Sobre et Élégant */
 .lightbox-nav {
-    position: absolute;
+    position: fixed;
     top: 50%;
     transform: translateY(-50%);
-    width: 50px;
-    height: 50px;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border: 2px solid var(--white);
-    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    background: transparent;
+    border: none;
     color: var(--white);
-    font-size: 24px;
+    font-size: 40px;
+    font-weight: 200;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: var(--transition-fast);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 10001;
+    opacity: 0.5;
 }
 
 .lightbox-nav:hover {
-    background: var(--white);
-    color: var(--primary);
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2);
 }
 
 .lightbox-prev {
-    left: 20px;
+    left: 40px;
 }
 
 .lightbox-next {
-    right: 20px;
+    right: 40px;
+}
+
+/* Compteur d'images */
+.lightbox-counter {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    z-index: 10001;
+    font-family: var(--font-body);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .lightbox-close {
+        top: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+        font-size: 32px;
+    }
+    
+    .lightbox-nav {
+        width: 50px;
+        height: 50px;
+        font-size: 32px;
+    }
+    
+    .lightbox-prev {
+        left: 15px;
+    }
+    
+    .lightbox-next {
+        right: 15px;
+    }
+    
+    .lightbox-counter {
+        bottom: 20px;
+        font-size: 12px;
+    }
+    
+    .lightbox-content img {
+        max-height: 80vh;
+    }
 }
 
 /* ====== RESPONSIVE ====== */

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ja'Photographie</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="camera-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 3H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div class="loading-text">Chargement</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="container">
+            <div class="header-bar-content">
+                <div class="social-icons" data-aos="fade-right">
+                    <a href="https://www.facebook.com/profile.php?id=100063477757306" target="_blank" rel="noopener noreferrer" title="Facebook" class="social-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="20px" width="20px">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/janellemenutphotographe/" target="_blank" rel="noopener noreferrer" title="Instagram" class="social-link">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" height="20px" width="20px">
+                            <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913a5.885 5.885 0 001.384 2.126A5.868 5.868 0 004.14 23.37c.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558a5.898 5.898 0 002.126-1.384 5.86 5.86 0 001.384-2.126c.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913a5.89 5.89 0 00-1.384-2.126A5.847 5.847 0 0019.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227a3.81 3.81 0 01-.899 1.382 3.744 3.744 0 01-1.38.896c-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421a3.716 3.716 0 01-1.379-.899 3.644 3.644 0 01-.9-1.38c-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 100-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 01-2.88 0 1.44 1.44 0 012.88 0z" fill="currentColor"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="contact-info" data-aos="fade-left">
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>06 26 63 73 20</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Janellemenutphotographe@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="accueil.html">
+                        <span class="logo-text">Ja'Photographie</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="portrait.html">Portrait</a></li>
+                    <li><a href="mariage.html">Mariage</a></li>
+                    <li><a href="grossesse-naissance.html">Grossesse · Naissance</a></li>
+                    <li><a href="deesse-glamour.html">Déesse · Glamour</a></li>
+                    <li><a href="contact.html" class="btn-cta active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-up">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 3H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Photographe Professionnelle</span>
+                </div>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    <span class="title-line">Contact</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    Réservez votre séance photo dès maintenant
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <main>
+        <!-- Reservation Form -->
+        <section class="reservation" id="contact">
+            <div class="container">
+                <h2 data-aos="fade-up">Réservation en ligne</h2>
+                <h3 data-aos="fade-up" data-aos-delay="100">Réservez votre séance dès maintenant. Nous confirmerons votre réservation par e-mail dans les 24h.</h3>
+                
+                <form class="reservation-form" data-aos="fade-up" data-aos-delay="200">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Votre nom et prénom *</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Votre e-mail *</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" required placeholder=" ">
+                        <label for="phone">Votre téléphone *</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="date" id="date" name="date" required placeholder=" ">
+                        <label for="date">Date souhaitée *</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Sélectionnez une prestation</option>
+                            <option value="portrait-solo">Portrait - Shooting Solo</option>
+                            <option value="portrait-duo">Portrait - Shooting Duo</option>
+                            <option value="portrait-groupe">Portrait - Shooting Groupe</option>
+                            <option value="mariage-preparatifs">Mariage - Préparatifs</option>
+                            <option value="mariage-ceremonie">Mariage - Cérémonie</option>
+                            <option value="mariage-reception">Mariage - Réception</option>
+                            <option value="mariage-complet">Mariage - Journée Complète</option>
+                            <option value="grossesse">Grossesse</option>
+                            <option value="nouveau-ne">Nouveau-né</option>
+                            <option value="pack-famille">Pack Famille (Grossesse + Nouveau-né)</option>
+                            <option value="glamour">Glamour Élégance</option>
+                            <option value="deesse">Déesse Intemporelle</option>
+                            <option value="boudoir">Boudoir Sensuel</option>
+                        </select>
+                        <label for="service">Type de prestation *</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder=" "></textarea>
+                        <label for="message">Votre message (optionnel)</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary magnetic-btn">Envoyer ma demande</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="offer">
+            <div class="container">
+                <div class="gallery-header" style="margin-bottom: 60px;">
+                    <h2 data-aos="fade-up">Informations de contact</h2>
+                </div>
+                
+                <div class="offer-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                    <div class="offer-content" data-aos="fade-up" data-aos-delay="100" style="text-align: center; padding: 40px; background: var(--white); border-radius: 16px; box-shadow: var(--shadow-lg);">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 60px; height: 60px; margin: 0 auto 20px; color: var(--primary);">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3 style="font-family: var(--font-elegant); font-size: 24px; color: var(--primary); margin-bottom: 15px;">Téléphone</h3>
+                        <p><a href="tel:0626637320" style="color: var(--gray-700); text-decoration: none; font-size: 18px;">06 26 63 73 20</a></p>
+                    </div>
+                    
+                    <div class="offer-content" data-aos="fade-up" data-aos-delay="200" style="text-align: center; padding: 40px; background: var(--white); border-radius: 16px; box-shadow: var(--shadow-lg);">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 60px; height: 60px; margin: 0 auto 20px; color: var(--primary);">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3 style="font-family: var(--font-elegant); font-size: 24px; color: var(--primary); margin-bottom: 15px;">Email</h3>
+                        <p><a href="mailto:Janellemenutphotographe@gmail.com" style="color: var(--gray-700); text-decoration: none; font-size: 16px; word-break: break-word;">Janellemenutphotographe@gmail.com</a></p>
+                    </div>
+                    
+                    <div class="offer-content" data-aos="fade-up" data-aos-delay="300" style="text-align: center; padding: 40px; background: var(--white); border-radius: 16px; box-shadow: var(--shadow-lg);">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 60px; height: 60px; margin: 0 auto 20px; color: var(--primary);">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <h3 style="font-family: var(--font-elegant); font-size: 24px; color: var(--primary); margin-bottom: 15px;">Localisation</h3>
+                        <p style="color: var(--gray-700); font-size: 18px;">Grand-Est, France</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info" data-aos="fade-up">
+                    <h3 style="font-family: var(--font-elegant); font-size: 28px; color: #c9a870; margin-bottom: 15px;">Ja'Photographie</h3>
+                    <p>Photographe professionnelle<br>dans le Grand-Est</p>
+                    <p style="margin-top: 20px;">
+                        <a href="mailto:Janellemenutphotographe@gmail.com" style="color: #a89080; text-decoration: none;">Janellemenutphotographe@gmail.com</a><br>
+                        <a href="tel:0626637320" style="color: #a89080; text-decoration: none;">06 26 63 73 20</a>
+                    </p>
+                </div>
+                <div class="footer-info" data-aos="fade-up" data-aos-delay="100">
+                    <p style="margin-bottom: 10px;"><strong style="color: #fff;">Suivez-moi</strong></p>
+                    <p>
+                        <a href="https://www.facebook.com/profile.php?id=100063477757306" target="_blank" rel="noopener" style="color: #a89080; text-decoration: none;">Facebook</a><br>
+                        <a href="https://www.instagram.com/janellemenutphotographe/" target="_blank" rel="noopener" style="color: #a89080; text-decoration: none;">@janellemenutphotographe</a>
+                    </p>
+                    <p style="margin-top: 20px; font-size: 13px;">SIRET : 92195374100019</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ja'Photographie. Tous droits réservés.</p>
+                <div class="designer-credit">
+                    <p>Site créé par <a href="https://noanwebdesign.netlify.app" target="_blank" rel="noopener">noanweb</a> | Instagram : <a href="https://www.instagram.com/noan.web/" target="_blank" rel="noopener">@noan.web</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

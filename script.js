@@ -302,17 +302,18 @@ style.textContent = `
 document.head.appendChild(style);
 
 // ============================================
-// PREMIUM LIGHTBOX
+// LIGHTBOX PREMIUM AVEC COMPTEUR
 // ============================================
 const lightbox = document.createElement('div');
 lightbox.className = 'lightbox';
 lightbox.innerHTML = `
+    <button class="lightbox-close"></button>
+    <button class="lightbox-nav lightbox-prev">‹</button>
+    <button class="lightbox-nav lightbox-next">›</button>
     <div class="lightbox-content">
         <img src="" alt="">
-        <button class="lightbox-close">×</button>
-        <button class="lightbox-nav lightbox-prev">‹</button>
-        <button class="lightbox-nav lightbox-next">›</button>
     </div>
+    <div class="lightbox-counter"></div>
 `;
 document.body.appendChild(lightbox);
 
@@ -320,11 +321,14 @@ const lightboxImg = lightbox.querySelector('img');
 const closeBtn = lightbox.querySelector('.lightbox-close');
 const prevBtn = lightbox.querySelector('.lightbox-prev');
 const nextBtn = lightbox.querySelector('.lightbox-next');
+const counter = lightbox.querySelector('.lightbox-counter');
 
 let currentImageIndex = 0;
 const galleryImages = Array.from(document.querySelectorAll('.gallery-item img'));
 
+// Ajouter le curseur pointer aux images de galerie
 galleryItems.forEach((item, index) => {
+    item.style.cursor = 'pointer';
     item.addEventListener('click', () => {
         currentImageIndex = index;
         showLightbox();
@@ -333,6 +337,8 @@ galleryItems.forEach((item, index) => {
 
 function showLightbox() {
     lightboxImg.src = galleryImages[currentImageIndex].src;
+    lightboxImg.alt = galleryImages[currentImageIndex].alt || 'Image';
+    updateCounter();
     lightbox.classList.add('active');
     document.body.style.overflow = 'hidden';
 }
@@ -342,31 +348,74 @@ function closeLightbox() {
     document.body.style.overflow = '';
 }
 
-closeBtn.addEventListener('click', closeLightbox);
+function updateCounter() {
+    counter.textContent = `${currentImageIndex + 1} / ${galleryImages.length}`;
+}
+
+function navigatePrev() {
+    currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+    lightboxImg.src = galleryImages[currentImageIndex].src;
+    lightboxImg.alt = galleryImages[currentImageIndex].alt || 'Image';
+    updateCounter();
+}
+
+function navigateNext() {
+    currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
+    lightboxImg.src = galleryImages[currentImageIndex].src;
+    lightboxImg.alt = galleryImages[currentImageIndex].alt || 'Image';
+    updateCounter();
+}
+
+// Event Listeners
+closeBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeLightbox();
+});
+
 lightbox.addEventListener('click', (e) => {
     if (e.target === lightbox) closeLightbox();
 });
 
 prevBtn.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
-    showLightbox();
+    navigatePrev();
 });
 
 nextBtn.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
-    showLightbox();
+    navigateNext();
 });
 
-// Keyboard navigation
+// Navigation au clavier
 document.addEventListener('keydown', (e) => {
     if (!lightbox.classList.contains('active')) return;
     
     if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft') prevBtn.click();
-    if (e.key === 'ArrowRight') nextBtn.click();
+    if (e.key === 'ArrowLeft') navigatePrev();
+    if (e.key === 'ArrowRight') navigateNext();
 });
+
+// Touch/Swipe support pour mobile
+let touchStartX = 0;
+let touchEndX = 0;
+
+lightbox.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+}, false);
+
+lightbox.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+}, false);
+
+function handleSwipe() {
+    if (touchEndX < touchStartX - 50) {
+        navigateNext();
+    }
+    if (touchEndX > touchStartX + 50) {
+        navigatePrev();
+    }
+}
 
 // ============================================
 // CUSTOM CURSOR (DÉSACTIVÉ)
